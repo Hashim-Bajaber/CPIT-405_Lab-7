@@ -1,0 +1,78 @@
+/* Task 3: */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  margin: 0;
+  padding: 1rem 5%;
+}
+
+header {
+  text-align: center;
+}
+
+#search-text {
+  width: 60%;
+  padding: 0.7rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+#search-text:focus {
+  border-color: #111;
+}
+
+.buttons {
+  margin-top: 1rem;
+}
+
+button {
+  margin: 0.3rem;
+  padding: 0.6rem 1rem;
+  font-size: 0.95rem;
+  color: #fff;
+  background-color: #111;
+  border: 1px solid #111;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+#status {
+  text-align: center;
+  font-weight: bold;
+}
+
+#search-results {
+  overflow: auto;
+}
+
+figure {
+  float: left;
+  width: 31%;
+  margin: 1%;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+figure a {
+  display: block;
+  height: 220px;
+  overflow: hidden;
+}
+
+figure img {
+  width: 100%;
+}
+
+figcaption {
+  padding: 0.5rem;
+  font-size: 0.85rem;
+}
